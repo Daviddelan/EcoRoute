@@ -4,15 +4,15 @@ import { getFirestore } from "firebase/firestore"; // Import Firestore
 import { getAuth } from "firebase/auth";
 import { getAnalytics } from "firebase/analytics";
 
-// Your web app's Firebase configuration
+// web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAiqFpqYN70Tg2MfJouoS7NLTLA83y0VeM",
-  authDomain: "cloudc-e9a08.firebaseapp.com",
-  projectId: "cloudc-e9a08",
-  storageBucket: "cloudc-e9a08.firebasestorage.app",
-  messagingSenderId: "772548153151",
-  appId: "1:772548153151:web:bcd145aa24a23e1058cd8a",
-  measurementId: "G-HFZ4JG5MM3",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 };
 
 // Initialize Firebase
