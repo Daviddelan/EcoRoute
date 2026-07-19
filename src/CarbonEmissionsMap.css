@@ -1,0 +1,171 @@
+/* Global container for the entire application */
+.carbon-emissions-container {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    position: relative;
+    background-color: #f8fdf7;
+}
+
+/* Input container styles */
+.input-container {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-box {
+    padding: 10px;
+    font-size: 16px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.input-box:focus {
+    border-color: #52b788;
+    box-shadow: 0 0 5px rgba(82, 183, 136, 0.5);
+}
+
+.location-button {
+    background-color: #52b788;
+    border: none;
+    padding: 10px;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.location-button:hover {
+    background-color: #40916c;
+}
+
+.location-button i {
+    font-size: 18px;
+}
+
+.button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #52b788;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #40916c;
+}
+
+/* Full-screen map container */
+.maps-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Routes info section */
+.routes-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    width: 300px;
+}
+
+.routes-info h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    color: #2d6a4f;
+}
+
+.route-info {
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.route-info:last-child {
+    border-bottom: none;
+}
+
+.route-info p {
+    margin: 5px 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Route color indicator */
+.route-info span {
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-left: 5px;
+    display: inline-block;
+}
+
+/* Reset button styles */
+.reset-button {
+    background-color: #52b788; /* Match the color of other buttons */
+    border: none;
+    padding: 10px;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+}
+
+.reset-button:hover {
+    background-color: #40916c; /* Match hover effect */
+}
+
+.reset-button i {
+    font-size: 18px;
+}
+
+/* Adjust button group layout */
+.button-group {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between buttons */
+}
+
+.superscript {
+    vertical-align: super;
+    font-size: smaller;
+  }
+  

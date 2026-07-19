@@ -1,0 +1,95 @@
+/* General container */
+.signin-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to bottom right, #d9f1da, #ffffff);
+  }
+  
+  /* Sign In box */
+  .signin-box {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 400px;
+  }
+  
+  /* Title and subtitle */
+  .signin-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #4caf50;
+    margin-bottom: 10px;
+  }
+  
+  .signin-subtitle {
+    color: #777;
+    margin-bottom: 20px;
+  }
+  
+  /* Form styles */
+  .signin-form .form-group {
+    text-align: left;
+    margin-bottom: 15px;
+  }
+  
+  .signin-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #4caf50;
+  }
+  
+  .signin-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  .signin-form input:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 4px rgba(76, 175, 80, 0.2);
+  }
+  
+  /* Button styles */
+  .signin-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .signin-button:hover {
+    background-color: #2e7d32;
+    transform: scale(1.05);
+  }
+  
+  /* Links */
+  .signin-links {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #555;
+  }
+  
+  .signin-links a {
+    color: #4caf50;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .signin-links a:hover {
+    text-decoration: underline;
+  }
+  
